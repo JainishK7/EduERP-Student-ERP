@@ -1,0 +1,93 @@
+/* Minimal reset — matches the Express client design system */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #1A1A18;
+  background: #F5F5F3;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: #185FA5; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── CSS variables ─────────────────────────────────────────────────────────── */
+:root {
+  --color-primary:        #185FA5;
+  --color-primary-light:  #E6F1FB;
+  --color-bg-page:        #F5F5F3;
+  --color-bg-surface:     #FFFFFF;
+  --color-bg-muted:       #F1EFE8;
+  --color-text-primary:   #1A1A18;
+  --color-text-secondary: #5F5E5A;
+  --color-text-tertiary:  #888780;
+  --color-border-light:   rgba(0,0,0,0.08);
+  --color-border-medium:  rgba(0,0,0,0.15);
+  --color-success-bg:     #EAF3DE;
+  --color-success-text:   #27500A;
+  --color-warning-bg:     #FAEEDA;
+  --color-warning-text:   #633806;
+  --color-danger-bg:      #FCEBEB;
+  --color-danger-text:    #791F1F;
+  --color-info-bg:        #E6F1FB;
+  --color-info-text:      #0C447C;
+  --radius-md:            8px;
+  --radius-lg:            12px;
+  --radius-full:          9999px;
+  --shadow-sm:            0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md:            0 4px 12px rgba(0,0,0,0.10);
+}
+
+/* ── Layout helpers ────────────────────────────────────────────────────────── */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.page-content { padding: 28px 0; }
+.card {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+}
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; }
+
+/* ── Typography ────────────────────────────────────────────────────────────── */
+h1 { font-size: 22px; font-weight: 500; }
+h2 { font-size: 18px; font-weight: 500; }
+h3 { font-size: 15px; font-weight: 500; }
+
+/* ── Tables ────────────────────────────────────────────────────────────────── */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th {
+  text-align: left; padding: 8px 12px;
+  font-size: 11px; font-weight: 500;
+  color: var(--color-text-secondary);
+  border-bottom: 1px solid var(--color-border-light);
+  text-transform: uppercase; letter-spacing: 0.05em;
+}
+td { padding: 10px 12px; border-bottom: 1px solid var(--color-border-light); }
+tr:last-child td { border-bottom: none; }
+
+/* ── Buttons ───────────────────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 16px; border-radius: var(--radius-md);
+  font-size: 13px; font-weight: 500; cursor: pointer;
+  border: 1px solid var(--color-border-medium);
+  background: transparent; color: var(--color-text-primary);
+  transition: opacity 0.15s;
+}
+.btn:hover { opacity: 0.8; }
+.btn-primary {
+  background: var(--color-primary); color: #fff;
+  border-color: var(--color-primary);
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D3D1C7; border-radius: 3px; }

@@ -1,0 +1,149 @@
+:root {
+  /* ── Brand colours ────────────────────────────────────────────── */
+  --color-primary:        #1E3A5F;
+  --color-primary-mid:    #2563A8;
+  --color-primary-light:  #EFF6FF;
+  --color-accent:         #0EA5E9;
+  --color-accent-light:   #E0F2FE;
+
+  /* ── Module accent colours ────────────────────────────────────── */
+  --color-students:       #7C3AED;
+  --color-students-light: #EDE9FE;
+  --color-courses:        #0891B2;
+  --color-courses-light:  #ECFEFF;
+  --color-attendance:     #059669;
+  --color-attendance-light:#ECFDF5;
+  --color-grades:         #D97706;
+  --color-grades-light:   #FFFBEB;
+  --color-notices:        #DC2626;
+  --color-notices-light:  #FEF2F2;
+
+  /* ── Neutrals ─────────────────────────────────────────────────── */
+  --color-gray-50:  #F8FAFC;
+  --color-gray-100: #F1F5F9;
+  --color-gray-200: #E2E8F0;
+  --color-gray-300: #CBD5E1;
+  --color-gray-400: #94A3B8;
+  --color-gray-500: #64748B;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1E293B;
+  --color-gray-900: #0F172A;
+
+  /* ── Semantic ─────────────────────────────────────────────────── */
+  --color-success-bg:     #ECFDF5;
+  --color-success-text:   #065F46;
+  --color-success-border: #059669;
+  --color-warning-bg:     #FFFBEB;
+  --color-warning-text:   #92400E;
+  --color-warning-border: #D97706;
+  --color-danger-bg:      #FEF2F2;
+  --color-danger-text:    #991B1B;
+  --color-danger-border:  #DC2626;
+  --color-info-bg:        #EFF6FF;
+  --color-info-text:      #1E3A5F;
+  --color-info-border:    #2563A8;
+
+  /* ── Surfaces ─────────────────────────────────────────────────── */
+  --color-bg-page:        #F1F5F9;
+  --color-bg-surface:     #FFFFFF;
+  --color-bg-muted:       #F8FAFC;
+  --color-bg-elevated:    #FFFFFF;
+
+  /* ── Text ─────────────────────────────────────────────────────── */
+  --color-text-primary:   #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-tertiary:  #94A3B8;
+  --color-text-inverse:   #FFFFFF;
+
+  /* ── Borders ──────────────────────────────────────────────────── */
+  --color-border-light:   #E2E8F0;
+  --color-border-medium:  #CBD5E1;
+  --color-border-strong:  #94A3B8;
+
+  /* ── Typography ───────────────────────────────────────────────── */
+  --font-brand:    'Playfair Display', Georgia, serif;
+  --font-heading:  'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-body:     'Inter', -apple-system, sans-serif;
+  --font-mono:     'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ── Font sizes ───────────────────────────────────────────────── */
+  --text-xs:   11px;
+  --text-sm:   12px;
+  --text-base: 13px;
+  --text-md:   14px;
+  --text-lg:   16px;
+  --text-xl:   18px;
+  --text-2xl:  22px;
+  --text-3xl:  28px;
+
+  /* ── Spacing ──────────────────────────────────────────────────── */
+  --space-1:  4px;  --space-2:  8px;  --space-3:  12px;
+  --space-4:  16px; --space-5:  20px; --space-6:  24px;
+  --space-8:  32px; --space-10: 40px; --space-12: 48px;
+
+  /* ── Radius ───────────────────────────────────────────────────── */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-2xl:  20px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ──────────────────────────────────────────────────── */
+  --shadow-sm:  0 1px 2px rgba(15,23,42,0.06);
+  --shadow-md:  0 4px 12px rgba(15,23,42,0.08);
+  --shadow-lg:  0 8px 24px rgba(15,23,42,0.10);
+  --shadow-xl:  0 16px 40px rgba(15,23,42,0.12);
+
+  /* ── Layout ───────────────────────────────────────────────────── */
+  --sidebar-width: 232px;
+  --topbar-height: 56px;
+
+  /* ── Transitions ──────────────────────────────────────────────── */
+  --transition-fast: 0.12s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.35s ease;
+}
+
+/* ── Dark mode ────────────────────────────────────────────────────── */
+[data-theme="dark"] {
+  --color-primary:        #60A5FA;
+  --color-primary-mid:    #3B82F6;
+  --color-primary-light:  #1E3A5F;
+  --color-accent:         #38BDF8;
+  --color-accent-light:   #0C4A6E;
+
+  --color-students:       #A78BFA;
+  --color-students-light: #2E1065;
+  --color-courses:        #22D3EE;
+  --color-courses-light:  #083344;
+  --color-attendance:     #34D399;
+  --color-attendance-light:#022C22;
+  --color-grades:         #FBBF24;
+  --color-grades-light:   #451A03;
+  --color-notices:        #F87171;
+  --color-notices-light:  #450A0A;
+
+  --color-bg-page:        #0A0F1E;
+  --color-bg-surface:     #111827;
+  --color-bg-muted:       #1F2937;
+  --color-bg-elevated:    #1F2937;
+
+  --color-text-primary:   #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-text-tertiary:  #64748B;
+
+  --color-border-light:   #1F2937;
+  --color-border-medium:  #374151;
+  --color-border-strong:  #4B5563;
+
+  --color-success-bg:     #022C22;
+  --color-success-text:   #6EE7B7;
+  --color-warning-bg:     #451A03;
+  --color-warning-text:   #FCD34D;
+  --color-danger-bg:      #450A0A;
+  --color-danger-text:    #FCA5A5;
+  --color-info-bg:        #1E3A5F;
+  --color-info-text:      #93C5FD;
+}
